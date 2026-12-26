@@ -1,0 +1,13 @@
+{
+  "arguments": {
+    "pid": 24632,
+    "session": "ses_e5d767b2387ffeuaKEc07h0IcewY:870cb9b9-492d-4a52-bdfc-6bce876513c7.9",
+    "window_id": 1639200
+  },
+  "result_error": false,
+  "result_summary": "✅ bring_to_front: pid 24632 hwnd 0x190320 is now foreground (was 0x905d2).",
+  "t_ms_from_session_start": 109138,
+  "t_start_ms_from_session_start": 75182,
+  "timestamp": "2026-12-22T15:59:40.372Z",
+  "tool": "bring_to_front"
+}

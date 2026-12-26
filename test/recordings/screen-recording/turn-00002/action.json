@@ -1,0 +1,33 @@
+{
+  "action_truth": {
+    "actual_delivery": "unknown",
+    "attempts": [],
+    "delivered_count": null,
+    "detail": null,
+    "effect": "unverifiable",
+    "escalation": null,
+    "evidence": [],
+    "fallbacks": [],
+    "refusal": null,
+    "requested_delivery": "background",
+    "route": "global_input",
+    "transport": "windows_targeted_injection"
+  },
+  "arguments": {
+    "pid": 24632,
+    "session": "ses_e5d767b2387ffeuaKEc07h0IcewY:870cb9b9-492d-4a52-bdfc-6bce876513c7.9",
+    "window_id": 1639200,
+    "x": 145,
+    "y": 129
+  },
+  "click_point": {
+    "x": 145.0,
+    "y": 129.0
+  },
+  "result_error": true,
+  "result_summary": "No screenshot of window 1639200 in this session: it has not been read yet. Call get_window_state(pid:24632, window_id:1639200) and take x,y from that window's own screenshot; pixels read off another window's screenshot do not apply to it.",
+  "t_ms_from_session_start": 48747,
+  "t_start_ms_from_session_start": 48435,
+  "timestamp": "2026-12-22T15:58:39.981Z",
+  "tool": "click"
+}

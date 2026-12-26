@@ -1,0 +1,11 @@
+{
+  "cursor": {
+    "present": true,
+    "sample_count": 1576
+  },
+  "schema_version": 1,
+  "started_at_monotonic_ms": 1797955466269,
+  "video": {
+    "present": false
+  }
+}
