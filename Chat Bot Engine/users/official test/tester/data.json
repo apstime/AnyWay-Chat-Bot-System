@@ -1,0 +1,14 @@
+{
+  "user": "tester",
+  "bot": "official test",
+  "messages": 16,
+  "vars": {
+    "visitor": "tester",
+    "last": null,
+    "name": null,
+    "bonus": 15
+  },
+  "data": {},
+  "created_at": 1798308414,
+  "updated_at": 1798309039
+}

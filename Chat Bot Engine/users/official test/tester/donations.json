@@ -1,0 +1,72 @@
+{
+  "user": "tester",
+  "bot": "official test",
+  "donations": [
+    {
+      "button": "pay",
+      "name": "Оплатить",
+      "amount": 10,
+      "user": "tester",
+      "creator": "creator_001",
+      "bot": "official test",
+      "time": 1798308429,
+      "type": "donate"
+    },
+    {
+      "button": "pay",
+      "name": "Оплатить",
+      "amount": 10,
+      "user": "tester",
+      "creator": "creator_001",
+      "bot": "official test",
+      "time": 1798308458,
+      "type": "donate"
+    },
+    {
+      "button": "pay",
+      "name": "Оплатить",
+      "amount": 10,
+      "user": "tester",
+      "creator": "creator_001",
+      "bot": "official test",
+      "time": 1798308464,
+      "type": "donate"
+    },
+    {
+      "button": "pay",
+      "name": "Оплатить",
+      "amount": 10,
+      "user": "tester",
+      "creator": "creator_001",
+      "bot": "official test",
+      "time": 1798309028,
+      "type": "donate"
+    }
+  ],
+  "notifications": [
+    {
+      "type": "sparks",
+      "amount": 15,
+      "user": "tester",
+      "bot": "official test",
+      "creator": "creator_001",
+      "time": 1798309034
+    },
+    {
+      "type": "sparks",
+      "amount": 15,
+      "user": "tester",
+      "bot": "official test",
+      "creator": "creator_001",
+      "time": 1798309038
+    },
+    {
+      "type": "sparks",
+      "amount": 15,
+      "user": "tester",
+      "bot": "official test",
+      "creator": "creator_001",
+      "time": 1798309039
+    }
+  ]
+}

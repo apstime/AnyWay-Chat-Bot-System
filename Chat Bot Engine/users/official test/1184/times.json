@@ -1,0 +1,15 @@
+{
+  "user": "1184",
+  "bot": "official test",
+  "frames": [
+    {
+      "scene": "Привет",
+      "path": [],
+      "idx": 1
+    }
+  ],
+  "pending": {
+    "var": "name"
+  },
+  "updated_at": 1798300006
+}
